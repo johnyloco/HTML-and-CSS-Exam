@@ -1,6 +1,6 @@
 # SoftUni exam
-Tree tasks
-For sure the code is not perfect but the time was limited of 6 hours
+Three tasks
+For sure the code is not perfect but the time was limited in 6 hours
 
 
 ## The first exc
@@ -23,7 +23,7 @@ I did more then what they were asking because in the screenshot was not required
 <img width="2921" height="1398" alt="Screenshot 2026-03-24 173114" src="https://github.com/user-attachments/assets/d930b45a-84a2-462b-9e18-20bf77f4aca0" />
 
 ### Certificate
-Point 286 from 300
+286 points from 300
 With comment:
 *01.Tech Academy - You did an excellent job.02.IntelliTech Studio - You did an excellent job.03. Galaxy Explorer - Good job, there are discrepancies in the size of the subheading, the background of the second section, the centering and the color of the footer.*
 <img width="780" height="1122" alt="258585" src="https://github.com/user-attachments/assets/1d08b136-5605-4a20-8d5a-e737e3f496b7" />
