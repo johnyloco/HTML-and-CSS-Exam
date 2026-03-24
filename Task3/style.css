@@ -1,0 +1,280 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+html {
+    font-family: "Source Code Pro", sans-serif;
+    font-optical-sizing: auto;
+    line-height: 2;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+h2{
+    font-size: 32px;
+    font-weight: 100;
+}
+
+/* Header */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+}
+
+.header .list {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.header a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav{
+    
+    margin: auto;
+
+}
+.nav li{
+    justify-content: space-between;
+    display: flex;
+    gap: 4rem;
+}
+.item a:hover {
+    opacity: 0.7;
+}
+#galaxy{
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+}
+#galaxy a{
+    background: transparent;
+    cursor: pointer;
+    outline: none;
+    padding: 1rem 2rem;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 600; 
+    font-size: 24px;   
+    text-decoration: none;
+    letter-spacing: 2px;
+    
+}
+
+/* Main */
+
+.section {
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* First photo section */
+
+.mainsec{
+    height: 100vh;
+    position: relative;
+}
+.mainsec .logo{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mainsec .filter{
+    position: absolute;
+    inset: 0px;
+    background-color: black;
+    opacity: 0.3;
+}
+
+.mainsec .title {
+    font-family: "Source Code Pro", monospace;
+    position: absolute;
+    font-size: 90px;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    width: max-content;
+}
+
+.mainsec .text {
+    font-family: "Source Code Pro", monospace;
+    position: absolute;
+    font-size: 18px;
+    width: 40%;
+    color: white;
+    text-align: center;
+    bottom: 10%;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%)
+}
+
+.mainsec .btnfirst{
+    position: absolute;
+    color: white;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: transparent;
+    cursor: pointer;
+    outline: none;
+    padding: 1rem 2rem;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 600; 
+    font-size: 24px;   
+    text-decoration: none;
+}
+
+/* 1st photos */
+
+.photos {
+    display: flex;
+    flex-direction: row;
+    gap: 2.5rem;
+    background-color: #f6f8fb;
+}
+
+.text {
+    display: flex;
+    gap: 3rem;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    opacity: 0.6;
+    margin: auto;
+    align-items: center;
+}
+
+.milkyway,
+.exoplanet {
+    max-width: 590px;
+}
+
+.firstgroup {
+    max-width: 600px;
+
+}
+
+.milkyway button, .exoplanet button{
+    display: flex;
+}
+.milkyway p, .exoplanet p{
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+.btn{
+    padding: 1rem 2rem;
+    background-color: #ffffff;
+    border-radius: 5px;
+    margin: auto;
+    cursor: pointer;
+}
+
+/* Signin section */
+
+.signin{
+    background-image: url(images/promo.jpg);
+    padding: 8rem;
+}
+.inner-box{
+    border: 1px solid rgb(149, 148, 148);
+    padding: 2rem;
+    display: flex;
+    gap: 2rem;
+    border-radius: 10px;
+    max-width: 1100px;
+    margin: auto;
+    align-items: center;
+    justify-content: space-around;
+}
+.inner-box p{
+    color: white;
+    font-size: 1.8em;
+}
+.cta-button{
+    background-color: white;
+    padding: 1rem 2rem;
+    font-size: 1.4rem;
+    border-radius: 10px;
+    color: rgb(149, 148, 148);
+    text-decoration: none;
+}
+
+/* Stranger phenomena TEXT SECTION */
+.text.strangest{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Secong group photos */
+.secondgroup {
+    max-width: 380px;
+    max-height: 380px;
+    
+}
+
+/* Empty */
+
+.empty{
+    margin: 180px;
+}
+
+/* Explore */
+
+.explorecnt{
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    border-bottom: 1px solid #abaeb3;
+}
+
+.explore h2{
+    font-size: 32px;
+    font-weight: 100;
+    opacity: 0.7;
+}
+.explore p{
+    color: #f35858;
+    font-size: 1.6em;
+    font-weight: 100;
+    display: flex;
+
+}
+
+/* Footer */
+
+footer{
+    background-color: #f6f8fb;
+    margin: auto;
+    
+}
